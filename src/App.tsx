@@ -3,6 +3,7 @@ import {
   ArrowDownRight,
   ArrowUpRight,
   Github,
+  Instagram,
   Linkedin,
   Mail,
   Menu,
