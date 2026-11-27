@@ -60,7 +60,7 @@ function Reveal({
 const socials = [
   {
     label: "Instagram",
-    href: "https://instagram.com/dharshanprabath",
+    href: "https://www.instagram.com/dharshxnn._/",
     icon: Instagram,
   },
   {
