@@ -68,6 +68,11 @@ const socials = [
     href: "https://github.com/dharshan555-code",
     icon: Github,
   },
+  {
+    label: "Instagram",
+    href: "https://www.instagram.com/dharshxnn._/",
+    icon: Instagram,
+  },
 ];
 
 function Navbar() {
